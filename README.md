@@ -194,10 +194,12 @@ If you find this project useful, please give it a star on GitHub!
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Ashish-code-lab/Port-Scanner/tree/master/0027-remove-element) |
 | [0086-partition-list](https://github.com/Ashish-code-lab/Port-Scanner/tree/master/0086-partition-list) |
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Ashish-code-lab/Port-Scanner/tree/master/0027-remove-element) |
 | [0037-sudoku-solver](https://github.com/Ashish-code-lab/Port-Scanner/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/Ashish-code-lab/Port-Scanner/tree/master/0040-combination-sum-ii) |
 | [0064-minimum-path-sum](https://github.com/Ashish-code-lab/Port-Scanner/tree/master/0064-minimum-path-sum) |
